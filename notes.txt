@@ -1,0 +1,11 @@
+[folder name]  = for dynamic routing - also called as slug
+(folder name) = routes groups
+_folder name = private folders for components (if you want components in app folder instead components app folder ke bahar rakhna)
+File based Routing hai page.js is main file 
+ also for every  folder layout js rehta jisme hum layout decide kar skte 
+
+
+ -- Babel is a compiler which converts modern js into old js that is used in react . 
+ -- Its a bundler - Webpack is a powerful static module bundler that takes all your project's various files (JavaScript, JSX, CSS, images, etc.), processes them, and combines them into optimized static assets (typically a single or a few bundled files) that a browser can efficiently load and run. 
+
+static site generation - ssr ka part he and jo build time pr hota hai , dynamically generated pages ko build time pr create or render karna 
