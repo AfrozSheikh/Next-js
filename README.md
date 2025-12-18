@@ -25,3 +25,23 @@
 - Static site generation – **SSR ka part he**
 - Jo **build time pr hota hai**
 - Dynamically generated pages ko **build time pr create or render karna**
+
+
+## Incremental Static Regeneration (ISR)
+
+- ISR = **Static + Dynamic ka mix**
+- Ye **SSG ka extension** hai
+- Page **build time pr generate hota hai**
+- Lekin baad me **specific time interval ke baad regenerate** ho jata hai
+
+- Pure site ko dubara build karne ki zarurat nahi hoti
+- Sirf **updated pages hi regenerate** hote hai
+
+- `revalidate` property ka use hota hai  
+  (time in seconds)
+
+- ISR use hota hai jab:
+  - Data frequently change hota ho
+  - Performance bhi chahiye
+  - Fresh data bhi chahiye
+
