@@ -45,3 +45,34 @@
   - Performance bhi chahiye
   - Fresh data bhi chahiye
 
+## By default all components are server side components
+ -  browser ki koi bhi cheeze use karne ke liye client component chahiye and wo banta "use client" se . 
+
+ ## Next.js me Hydration kya hoti hai?
+
+ - Next.js Server-Side Rendering (SSR) use karta hai. Iska matlab:
+
+ - Server pe pehle HTML generate hota hai
+
+ - Browser ko HTML milta hai (page turant dikh jata hai)
+
+ - Phir JavaScript load hoti hai
+
+  - React browser me us HTML ko “hydrate” karta hai
+👉 yani HTML ko React components + event handlers se connect karta hai
+
+## Hydration Error kya hota hai?
+
+ - Jab server se aaya hua HTML aur browser me React ka render output match nahi karta, tab error aata hai:
+
+ ## Client side me Async Await nahi hota ye sirf server side me rehta  
+
+ ## Server side me data fetching using fetch hoti hai. And ye fetch() normal js wali fetch() nahi next ki apni khud ki hai
+
+ ## Next JS me loading state handle karne ke Suspense component use karte means wo particular data load hone tk loading dikhate this is called as streaming in Next-js
+
+ ## loading k liye direct loading.js file banane ki with rafc of loading (but in that folder chahiye near page.js)
+
+
+
+
